@@ -22,7 +22,7 @@ The tool collects local inventory and historical evidence, consolidating the inf
 
 Explore an interactive example of the assessment report without downloading or executing the script.
 
-[View Live Demo](https://paulocostatipe.github.io/Windows-Server-Decommission-Assessment/)
+[View Live Demo](https://paulocostatipe.github.io/Windows-Server-Decommission-Assessment/demo/)
 
 ## Features
 
